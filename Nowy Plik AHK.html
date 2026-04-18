@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy - Discord Bot</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0b1b3a, #0f2a5a);
+    color: #e0f2ff;
+    overflow-x: hidden;
+}
+
+/* tło */
+.bg {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at top, #1d4ed8, transparent 60%),
+                radial-gradient(circle at bottom, #38bdf8, transparent 60%);
+    opacity: 0.2;
+    animation: moveBg 10s infinite alternate;
+    z-index: -1;
+}
+
+@keyframes moveBg {
+    from { transform: scale(1); }
+    to { transform: scale(1.2); }
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h1 { text-align: center; color: #38bdf8; }
+
+h2 { color: #60a5fa; margin-top: 20px; }
+
+p { color: #cfe8ff; line-height: 1.6; }
+
+/* przycisk języka */
+.lang-btn {
+    display: block;
+    margin: 0 auto 20px auto;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: #1d4ed8;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.lang-btn:hover {
+    background: #38bdf8;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 30px;
+    opacity: 0.7;
+    font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<div class="container">
+
+<button class="lang-btn" onclick="toggleLang()">🌐 PL / EN</button>
+
+<h1 id="title">📄 Polityka Prywatności</h1>
+
+<div id="pl">
+
+<h2>1. Dane użytkownika</h2>
+<p>Bot może przetwarzać ID użytkownika Discord oraz dane techniczne wymagane do działania.</p>
+
+<h2>2. Serwer ID</h2>
+<p>Wykorzystywane do działania komend na serwerze.</p>
+
+<h2>3. Kanały</h2>
+<p>Bot używa kanałów tekstowych i głosowych.</p>
+
+<h2>4. Komendy</h2>
+<p>Przetwarzane są komendy np. !play, !stop.</p>
+
+<h2>5. Brak zapisu</h2>
+<p>Bot nie zapisuje danych na stałe.</p>
+
+<h2>6. Brak sprzedaży</h2>
+<p>Dane nie są udostępniane osobom trzecim.</p>
+
+<h2>7. Bezpieczeństwo</h2>
+<p>Brak dostępu do haseł i DM.</p>
+
+<h2>8. YouTube</h2>
+<p>Muzyka pochodzi ze streamów YouTube.</p>
+
+<h2>9. API</h2>
+<p>Bot działa w ramach Discord API.</p>
+
+<h2>10. Kontakt</h2>
+<p>Kontakt z właścicielem bota.</p>
+
+</div>
+
+<div id="en" style="display:none">
+
+<h2>1. User Data</h2>
+<p>The bot may process Discord user ID and technical data required for functionality.</p>
+
+<h2>2. Server ID</h2>
+<p>Used for command execution on servers.</p>
+
+<h2>3. Channels</h2>
+<p>The bot uses text and voice channels.</p>
+
+<h2>4. Commands</h2>
+<p>Processes commands such as !play and !stop.</p>
+
+<h2>5. No Storage</h2>
+<p>The bot does not permanently store any data.</p>
+
+<h2>6. No Sharing</h2>
+<p>Data is not shared with third parties.</p>
+
+<h2>7. Security</h2>
+<p>No access to passwords or private messages.</p>
+
+<h2>8. YouTube</h2>
+<p>Music is streamed from YouTube.</p>
+
+<h2>9. API Usage</h2>
+<p>The bot operates under Discord API rules.</p>
+
+<h2>10. Contact</h2>
+<p>Contact the bot owner for questions.</p>
+
+</div>
+
+<div class="footer">
+© 2026 Discord Bot Privacy Policy
+</div>
+
+</div>
+
+<script>
+function toggleLang() {
+    const pl = document.getElementById("pl");
+    const en = document.getElementById("en");
+
+    if (pl.style.display === "none") {
+        pl.style.display = "block";
+        en.style.display = "none";
+    } else {
+        pl.style.display = "none";
+        en.style.display = "block";
+    }
+}
+</script>
+
+</body>
+</html>
